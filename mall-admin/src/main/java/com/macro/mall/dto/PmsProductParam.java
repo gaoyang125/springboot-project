@@ -7,10 +7,6 @@ import lombok.EqualsAndHashCode;
 
 import java.util.List;
 
-/**
- * 创建和修改商品的请求参数
- * Created by macro on 2018/4/26.
- */
 @Data
 @EqualsAndHashCode
 public class PmsProductParam extends PmsProduct{
